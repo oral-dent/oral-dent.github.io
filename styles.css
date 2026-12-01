@@ -359,3 +359,69 @@ footer .foot > span {
     margin-top: 5px;
   }
 }
+
+
+/* =====================================
+   GALERÍA DE RESTAURACIONES CON RESINA
+===================================== */
+
+.resin-gallery {
+  padding: 70px 0;
+  background: #F4FAFD;
+  scroll-margin-top: 100px;
+}
+
+.resin-gallery .section-head {
+  max-width: 800px;
+  margin: 0 auto 35px;
+}
+
+.resin-gallery .section-head p {
+  color: #526579;
+  line-height: 1.8;
+}
+
+.resin-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 35px;
+}
+
+.resin-gallery-grid img {
+  display: block;
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 1px solid #DCEAF2;
+  box-shadow: 0 8px 22px rgba(20, 70, 100, 0.10);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.resin-gallery-grid img:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(20, 70, 100, 0.16);
+}
+
+.resin-gallery .center {
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .resin-gallery {
+    padding: 45px 0;
+  }
+
+  .resin-gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .resin-gallery-grid img {
+    height: auto;
+    max-height: 420px;
+    object-fit: contain;
+    background: #FFFFFF;
+  }
+}
