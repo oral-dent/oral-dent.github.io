@@ -93,7 +93,7 @@ function requestAppointment(){
     El mensaje se construye con saltos de línea reales y encodeURIComponent()
     para que llegue ordenado, incluso si contiene tildes, ñ o caracteres especiales.
   */
-  const whatsappNumber='51981760638';
+  const whatsappNumber='51988778332';
 
  const whatsappMessage = `
 ORAL DENT — SOLICITUD DE CITA
